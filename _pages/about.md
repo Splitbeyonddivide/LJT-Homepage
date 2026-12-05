@@ -10,7 +10,7 @@ redirect_from:
 About Me
 ======
 
-I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**, led by **Professor Junxian He**. My research focuses on **natural language processing** and **machine learning**. Professor Junxian He is my PhD supervisor and previously advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU). I graduated from SJTU in June 2024.
+I am **Junteng Liu**, a first-year PhD candidate at the **HKUST NLP Group**, a research group at the Hong Kong University of Science and Technology led by **Professor Junxian He**. My research focuses on **natural language processing** and **machine learning**. Professor Junxian He is my PhD supervisor and previously advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU). I graduated from SJTU in June 2024.
 
 Research Interests
 ======
@@ -35,9 +35,9 @@ Academic Background
 Research Experience
 ======
 
-- **Research Intern**, MINIMAX, February 2025 - Present
-- **Research Intern**, Tencent WXG, June 2024 - September 2024 (Advisor: Zifei Shan)
-- **Research Intern**, Shanghai AI Lab, June 2023 - December 2023 (Advisor: Prof. Yu Cheng)
+- **Research Intern**, MINIMAX (AI/technology company), February 2025 - Present
+- **Research Intern**, Tencent WXG (part of Tencent), June 2024 - September 2024 (Advisor: Zifei Shan)
+- **Research Intern**, Shanghai AI Lab (AI research laboratory), June 2023 - December 2023 (Advisor: Prof. Yu Cheng)
 
 Publications
 ======
